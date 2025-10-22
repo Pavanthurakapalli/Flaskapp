@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+flask-marshmallow
+marshmallow
+PyJWT
+mysql-connector-python
+python-dotenv
+celery
+redis
+click

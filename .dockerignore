@@ -1,0 +1,15 @@
+Ignore virtual environment
+venv
+
+Ignore Python cache files
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Ignore IDE/editor files
+.vscode
+.idea
+
+Ignore other misc files
+.env
